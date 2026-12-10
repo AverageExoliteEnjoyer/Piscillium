@@ -1,6 +1,5 @@
 package com.github.averageexoliteenjoyer.piscillium.entity;
 
-import net.minecraft.block.material.Material;
 import net.minecraft.entity.SharedMonsterAttributes;
 import net.minecraft.entity.passive.EntityWaterMob;
 import net.minecraft.world.World;
