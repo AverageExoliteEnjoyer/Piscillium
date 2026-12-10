@@ -1,4 +1,4 @@
-package com.myname.mymodid;
+package com.github.averageexoliteenjoyer.piscillium;
 
 import java.io.File;
 
